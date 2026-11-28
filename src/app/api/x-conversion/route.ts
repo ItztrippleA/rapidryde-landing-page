@@ -1,8 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendXConversion, type XConversionKind } from "@/lib/x-conversions";
 
-export const runtime = "nodejs";
-
 type Body = {
   kind?: XConversionKind;
   eventSourceUrl?: string;
