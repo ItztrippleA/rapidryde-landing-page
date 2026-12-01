@@ -24,6 +24,7 @@ export function SiteFooter() {
           <FooterLink href="/#drivers">Drivers</FooterLink>
           <FooterLink href="/#safety">Safety</FooterLink>
           <FooterLink href="/waitlist">Join the waitlist</FooterLink>
+          <FooterLink href="/privacy">Privacy policy</FooterLink>
         </Box>
         <Box>
           <Typography variant="h4">Pilot</Typography>
