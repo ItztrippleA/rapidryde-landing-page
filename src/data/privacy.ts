@@ -18,397 +18,230 @@ export type PolicySection = {
 
 export const privacySections: PolicySection[] = [
   {
-    id: "who-we-are",
+    id: "introduction",
     number: "01",
-    title: "Who we are and what this policy covers",
+    title: "Introduction",
     blocks: [
       {
         kind: "p",
-        text: "This policy explains how RapydRyd Innovations Limited (RC No. 10009861) collects, uses, shares and protects your personal data when you use the RapydRyd rider app, the RapydRyd driver app and our website, www.rapydryd.com.",
+        text: "This Privacy Policy explains how RapydRyd Innovations Limited (RC No. 10009861) (\u201cRapydRyd\u201d, or \u201cthe Company\u201d) collects, uses, stores, discloses and protects personal data when individuals use the RapydRyd rider application, driver application, website and related services.",
       },
       {
         kind: "p",
-        text: "In this policy, \u201cRapydRyd\u201d, \u201cwe\u201d, \u201cus\u201d and \u201cour\u201d mean RapydRyd Innovations Limited, No. 1, MKK Plaza, Oladipo Diya Street, Gudu District, FCT, Nigeria. We are the data controller for the personal data described here.",
+        text: "This Policy applies to riders, drivers, business account users, persons who contact the Company and visitors to its website. The Company processes personal data in accordance with the Nigeria Data Protection Act 2023 (\u201cNDPA\u201d) and applicable regulations and directives of the Nigeria Data Protection Commission (\u201cNDPC\u201d).",
       },
-      {
-        kind: "p",
-        text: "\u201cYou\u201d means a rider, a driver, a business account user, a person who contacts us, or a visitor to our website.",
-      },
-      {
-        kind: "p",
-        text: "We process personal data in line with the Nigeria Data Protection Act 2023 (the \u201cNDPA\u201d) and the regulations and guidance issued by the Nigeria Data Protection Commission (the \u201cNDPC\u201d).",
-      },
-      {
-        kind: "p",
-        text: "By using RapydRyd you confirm that you have read this policy. Where the law requires your consent for a particular use of your data, we ask for it separately.",
-      },
-      { kind: "p", text: "For privacy questions or requests, write to support@rapydryd.com." },
     ],
   },
   {
-    id: "information-we-collect",
+    id: "controller",
     number: "02",
-    title: "Information we collect",
+    title: "Identity and contact of the data controller",
     blocks: [
-      { kind: "p", text: "We collect the information below, depending on how you use RapydRyd." },
-      { kind: "sub", title: "Information you give us" },
       {
-        kind: "list",
-        items: [
-          "Account details: name, phone number, email address, profile photo, language preference and, for business accounts, company name and billing contact.",
-          "Driver verification details: government-issued identification (such as your National Identification Number, where you provide it), driver\u2019s licence, vehicle registration and ownership documents, insurance details, a selfie for identity matching, emergency contact, and the results of checks carried out by our verification team or partners.",
-        ],
+        kind: "p",
+        text: "The data controller is RAPYDRYD INNOVATIONS LIMITED (RC NO. 10009861), of No. 1, MKK Plaza, Oladipo Diya Street, Gudu District, FCT, Nigeria. Privacy enquiries and requests may be sent to support@rapydryd.com.",
       },
       {
         kind: "p",
-        text: "You provide this information yourself as part of KYC; we do not obtain it without your involvement.",
-      },
-      {
-        kind: "list",
-        items: [
-          "Trip requests: pickup and drop-off points, landmark descriptions, notes you add for a driver, saved places such as Home and Work, and scheduled trips.",
-          "Support and complaints: messages, photos and documents you send to our support team or through the complaints and appeals process.",
-          "Payment details: your chosen payment method and, where relevant, bank account details for driver payouts. Card details are handled by our payment partners and not stored by us.",
-        ],
-      },
-      { kind: "sub", title: "Information we collect when you use the service" },
-      {
-        kind: "list",
-        items: [
-          "Location data: your device location while you use the app, and a driver\u2019s location while the driver is online or on a trip (see section 4).",
-          "Trip data: route, time, distance, fare, ratings, trip PIN checks, trip-sharing activity and cancellations.",
-          "Device and usage data: device model, operating system, app version, IP address, crash logs and how you use the app.",
-        ],
-      },
-      { kind: "sub", title: "Information from others" },
-      {
-        kind: "list",
-        items: [
-          "Other users, for example a rider who adds you to a shared trip or commute group, and a driver or rider who rates you or makes a complaint.",
-          "Verification, identity-check, payment and licensed financing partners, where you have asked to use their services.",
-          "Your employer, where you use a business account that your employer set up.",
-        ],
-      },
-      { kind: "p", text: "We do not ask for more information than we need. Where we ask for something optional, we say so." },
-      { kind: "sub", title: "Features not yet live at launch" },
-      {
-        kind: "p",
-        text: "WhatsApp booking, in-trip safety camera, and certain commute / \u201cRide Now, Pay Later\u201d flows may be introduced after launch. When they go live, we will update this policy and, where required, ask for additional consent.",
+        text: "The Company determines the purposes and means of processing personal data in connection with the operation of the RapydRyd platform. Where third-party providers process personal data on the Company's behalf, the Company shall put appropriate contractual and security safeguards in place.",
       },
     ],
   },
   {
-    id: "how-we-use",
+    id: "data-collected",
     number: "03",
-    title: "How we use your information",
+    title: "Personal data collected",
+    blocks: [
+      { kind: "p", text: "Depending on the service used, the Company may collect:" },
+      {
+        kind: "list",
+        items: [
+          "Account information, including name, telephone number, email address, profile photograph and business account details;",
+          "Driver verification information, including identification documents, driver's licence, vehicle registration, ownership and insurance details, selfie or identity-matching information, emergency contact details and verification results;",
+          "Trip information, including pickup and drop-off points, landmark descriptions, saved places, scheduled trips, route, distance, duration, fare, ratings, trip PIN checks and cancellation records;",
+          "Payment and payout information, including payment references, selected payment method and bank details required for driver payouts;",
+          "Support information, including complaints, messages, photographs, documents and feedback; and",
+          "Technical and usage information, including device details, operating system, application version, IP address, crash logs and application usage.",
+        ],
+      },
+      {
+        kind: "p",
+        text: "The Company may also receive relevant information from other users, employers administering business accounts, verification providers, payment providers and licensed financing partners where the user requests or participates in the relevant service. Full payment card details are handled by payment partners and are not stored by the Company under its current arrangements.",
+      },
+    ],
+  },
+  {
+    id: "purpose-and-lawful-basis",
+    number: "04",
+    title: "Purpose and lawful basis of processing",
     blocks: [
       {
         kind: "p",
-        text: "We use personal data only for specific purposes, each tied to a lawful basis under the NDPA.",
-      },
-      {
-        kind: "table",
-        columns: ["Purpose", "What it involves", "Lawful basis"],
-        rows: [
-          [
-            "Provide the service",
-            "Create your account, match riders with drivers, calculate fares, process payments and driver payouts",
-            "Performance of a contract",
-          ],
-          [
-            "Safety and trust",
-            "Verify drivers, check trip PINs, enable trip sharing, investigate incidents, run CaseTrack complaints and appeals",
-            "Contract, legitimate interests and, where needed, vital interests",
-          ],
-          [
-            "Driver verification (KYC)",
-            "Confirm identity and eligibility to drive on the platform using documents and selfie you provide",
-            "Contract and legitimate interests; consent where required for the selfie/identity match",
-          ],
-          ["Improve pickups", "Learn which landmarks and gates drivers find useful (LocalIQ)", "Legitimate interests"],
-          ["Support", "Answer questions, resolve disputes, send service messages", "Contract and legitimate interests"],
-          [
-            "Prevent fraud and misuse",
-            "Detect fake accounts, abuse, payment fraud and policy breaches",
-            "Legitimate interests and legal obligation",
-          ],
-          [
-            "Meet legal duties",
-            "Respond to regulators, keep tax and transport-licensing records, comply with lawful requests",
-            "Legal obligation",
-          ],
-          [
-            "Marketing",
-            "Send offers, promotions and news about RapydRyd",
-            "Consent, which you can withdraw at any time",
-          ],
-          [
-            "Analytics and product development",
-            "Understand how the apps are used, fix errors and develop features such as True Earnings",
-            "Legitimate interests",
-          ],
-          [
-            "Optional features",
-            "Trusted-contact alerts, partner offers, and (when available) voice notes or camera features",
-            "Consent",
-          ],
-        ],
-      },
-      { kind: "p", text: "We do not sell your personal data." },
-      { kind: "sub", title: "Scoring and human review" },
-      {
-        kind: "p",
-        text: "We use internal scores and signals to help with safety, fraud prevention, trip quality and platform health. Examples include patterns that suggest unusual account behaviour, repeated cancellations or complaints, or risk indicators on trips. These scores help our team prioritise reviews. No driver is deactivated, suspended or permanently restricted, and no significant account action is taken, based only on an automated score.",
+        text: "The Company processes personal data for account administration; matching riders with drivers; booking and managing trips; calculating fares and processing payments; driver verification; safety and incident management; customer support; fraud prevention; legal and regulatory compliance; service improvement and analytics; and marketing where the user has given the required consent.",
       },
       {
         kind: "p",
-        text: "A member of our operations or compliance team reviews the case and decides, with guidance from our legal and compliance advisers where needed. You can contact us to ask for a review of a decision that affects you.",
+        text: "Depending on the activity, processing is based on the performance of a contract or steps taken at the user's request, compliance with a legal obligation, the user's consent, protection of vital interests, or the Company's legitimate interests where those interests do not override the user's rights and freedoms. Where consent is required, it shall be obtained separately and may be withdrawn.",
       },
     ],
   },
   {
     id: "location",
-    number: "04",
-    title: "Location data and LocalIQ",
-    blocks: [
-      { kind: "p", text: "Location is central to a ride, so we handle it with extra care." },
-      {
-        kind: "defs",
-        items: [
-          {
-            term: "Riders",
-            text: "we use your location to show nearby drivers, suggest a pickup point and let your driver find you. You can turn location off and type a pickup point instead, though some features will work less well.",
-          },
-          {
-            term: "Drivers",
-            text: "we collect your location while you are online and during trips, so we can match you with riders, calculate fares and distances, and support rider safety. We do not track a driver\u2019s location when the driver is offline.",
-          },
-          {
-            term: "Trip sharing",
-            text: "if you share a trip, your chosen contact can see your live trip details until the trip ends.",
-          },
-          {
-            term: "LocalIQ",
-            text: "when a rider confirms a pickup and a driver finds it useful, we may record the landmark and its description (for example, \u201cKaru Market, main gate\u201d) to improve future pickups. We store landmarks as places, not as information about a particular person, and we remove personal details from the notes before reuse.",
-          },
-          { term: "Retention", text: "precise trip location is kept for 12 months, then deleted or anonymised." },
-        ],
-      },
-      {
-        kind: "p",
-        text: "We do not use hidden tracking, and we do not share your precise location with advertisers.",
-      },
-    ],
-  },
-  {
-    id: "sharing",
     number: "05",
-    title: "Who we share your information with",
+    title: "Location information",
     blocks: [
       {
         kind: "p",
-        text: "We share personal data only where it is needed for the service, where the law requires it, or where you ask us to.",
-      },
-      {
-        kind: "defs",
-        items: [
-          {
-            term: "Drivers and riders",
-            text: "once a trip is accepted, a driver sees the rider\u2019s first name, rating, pickup point and notes. A rider sees the driver\u2019s name, photo, rating, vehicle and plate number. The full drop-off address is shown to the driver only after acceptance.",
-          },
-          {
-            term: "People you choose",
-            text: "contacts you invite to share a trip, split a fare or join a commute group see the details needed for that trip.",
-          },
-          {
-            term: "Service providers",
-            text: "companies that help us run RapydRyd, such as cloud hosting, maps, email delivery, payments, identity and document verification, customer support tools and analytics. They act on our instructions under written data-protection terms. Identity-verification providers process data as our processors for the checks we request.",
-          },
-          {
-            term: "Partners",
-            text: "DriverCare partners (for example fuel, health cover and other offers) and licensed financing partners receive only what you have agreed to share, or what is needed to provide a service you asked for.",
-          },
-          {
-            term: "Authorities and legal needs",
-            text: "regulators, law enforcement, courts and transport authorities where the law requires it or where it is necessary to protect someone\u2019s safety or rights. We review each request and share only what is legally required.",
-          },
-          {
-            term: "Business changes",
-            text: "if RapydRyd is involved in a merger, investment or sale, your data may be transferred to the new owner, who must continue to protect it under this policy.",
-          },
-        ],
+        text: "Location data is used to identify nearby drivers, facilitate pickups, support navigation, calculate trip distance and fares, and assist with safety and trip management. A driver's location is collected while the driver is online or undertaking a trip; the Company does not track a driver while offline.",
       },
       {
         kind: "p",
-        text: "We do not share your phone number directly; calls and messages go through the app where possible.",
+        text: "Where a user voluntarily shares a trip, the selected contact may view relevant live trip information until the trip ends. The LocalIQ feature may retain useful landmark descriptions to improve future pickups. Personal details shall be removed from landmark notes before they are reused for general pickup assistance.",
       },
       {
         kind: "p",
-        text: "We never sell personal data or rent it to third parties for their own marketing.",
+        text: "Users may disable location permissions or enter pickup points manually where the application permits, although some functions may be affected. The Company does not use hidden location tracking or share precise user location with advertisers. Precise trip location and route records are retained for twelve (12) months and thereafter deleted or anonymised, subject to lawful retention requirements.",
       },
     ],
   },
   {
-    id: "shared-trips",
+    id: "disclosure",
     number: "06",
-    title: "Shared trips, commute plans and features coming later",
-    blocks: [
-      {
-        kind: "defs",
-        items: [
-          {
-            term: "Shared trips and fare splits.",
-            text: "If you invite a friend or colleague to a shared trip, we use their phone number or contact details only to send the invitation and run that trip. If you are the person invited, you can decline, and we will not use your details for marketing unless you create an account and agree.",
-          },
-          {
-            term: "Commute groups and monthly plans (when available).",
-            text: "If you join a colleague commute group, other members see your first name, pickup area and schedule, and nothing more. Where a monthly plan or a \u201cRide Now, Pay Later\u201d option is offered, the lending itself is provided by a licensed partner (see section 7).",
-          },
-          {
-            term: "WhatsApp booking (future release).",
-            text: "When WhatsApp booking becomes available, we will receive your WhatsApp number, display name and the messages you send to our booking agent. We will update this policy and describe how long those conversations are kept before that feature goes live. Please do not send card numbers or passwords in chat.",
-          },
-        ],
-      },
-    ],
-  },
-  {
-    id: "payments",
-    number: "07",
-    title: "Payments, DriverCare and licensed financing partners",
-    blocks: [
-      {
-        kind: "defs",
-        items: [
-          {
-            term: "Payments",
-            text: "payments and driver payouts are processed by licensed payment providers. We receive confirmation of payment and limited details such as the last four digits of a card, and we do not store full card numbers.",
-          },
-          {
-            term: "DriverCare",
-            text: "if you join a DriverCare benefit, such as a partner discount, fuel offer or health cover (HMO), we share your name and contact details with the partner, and your eligibility, only to the extent you agreed. Joining is optional. Health information is sensitive personal data; we do not collect or keep it ourselves. The licensed provider handles it under its own terms.",
-          },
-          {
-            term: "Ride Now, Pay Later and monthly commute plans (when available)",
-            text: "credit is provided and decided by a licensed lending partner, not by RapydRyd. If you apply, we pass your application details and the information you consent to share (such as trip history) to the partner. The partner is a separate controller for the data it receives. Repayment, credit checks and reporting are the partner\u2019s responsibility.",
-          },
-          {
-            term: "True Earnings",
-            text: "drivers can see fares, fees and estimated take-home for their own trips. We do not show one driver\u2019s earnings to another.",
-          },
-        ],
-      },
-    ],
-  },
-  {
-    id: "transfers-retention-security",
-    number: "08",
-    title: "International transfers, retention and security",
+    title: "Disclosure of personal data",
     blocks: [
       {
         kind: "p",
-        lead: "International transfers.",
-        text: "Some of our service providers (including cloud hosting and email delivery) store or process data outside Nigeria. Where that happens, we transfer data only with appropriate safeguards under the NDPA, such as written contracts that require protection of your data, or another mechanism the law allows. We do not currently operate our own SMS gateway.",
+        text: "The Company may disclose personal data only where reasonably necessary for the service, authorised by the user or permitted or required by law. Recipients may include:",
       },
-      { kind: "sub", title: "How long we keep information" },
-      {
-        kind: "table",
-        columns: ["Data", "Retention"],
-        rows: [
-          ["Account details", "While your account is active and 12 months after closure"],
-          [
-            "Driver verification documents",
-            "While the driver is active and 24 months after leaving, unless the law requires longer",
-          ],
-          [
-            "Selfie / identity-matching image",
-            "While the driver is active and up to 12 months after leaving, or earlier if no longer needed",
-          ],
-          ["Precise trip location and routes", "12 months, then deleted or anonymised"],
-          ["Trip, fare and payment records", "6 years (tax and accounting)"],
-          ["Support and complaint records", "3 years after the case closes"],
-          ["Voice notes (when available)", "90 days unless linked to an open complaint"],
-          ["Marketing preferences", "Until you withdraw consent"],
-        ],
-      },
-      { kind: "p", text: "When the retention period ends, we delete the data or remove anything that could identify you." },
-      {
-        kind: "p",
-        lead: "Security.",
-        text: "We use access controls, encryption in transit, secure storage, role-based staff access and regular reviews to protect your data. No system is completely secure, so please keep your login details and trip PIN private.",
-      },
-      {
-        kind: "p",
-        lead: "Data breaches.",
-        text: "If a breach is likely to put your rights and freedoms at risk, we will notify the NDPC within 72 hours of becoming aware of it and tell affected people without undue delay, explaining what happened and what you can do.",
-      },
-    ],
-  },
-  {
-    id: "your-rights",
-    number: "09",
-    title: "Your rights",
-    blocks: [
-      { kind: "p", text: "Under the NDPA you have the right to:" },
       {
         kind: "list",
         items: [
-          "Be informed about how we use your data",
-          "Access the personal data we hold about you and get a copy",
-          "Correct data that is wrong or incomplete",
-          "Delete your data where we no longer need it or have no legal reason to keep it",
-          "Restrict or object to certain uses, including direct marketing, at any time",
-          "Receive your data in a commonly used format and ask us to send it to another provider (portability)",
-          "Withdraw consent where we rely on it, without affecting what we did before you withdrew",
-          "Ask for a person to review a decision that significantly affects you and that involved automated scoring",
+          "Riders and drivers, to the extent necessary to identify one another and complete an accepted trip;",
+          "Contacts invited by a user to participate in a shared trip, fare split or commute group;",
+          "Service providers, including cloud hosting, mapping, payment, identity verification, customer support and analytics providers, acting under appropriate safeguards;",
+          "DriverCare or other commercial partners, where a user elects to receive a relevant benefit;",
+          "Licensed financing partners, where a user applies for a financing product and authorises the necessary disclosure;",
+          "Courts, regulators, law enforcement agencies and competent authorities where disclosure is lawfully required or necessary to protect safety or legal rights; and",
+          "A successor or acquiring entity in connection with a lawful merger, restructuring, investment or sale of the Company's business.",
         ],
       },
       {
         kind: "p",
-        lead: "How to use your rights.",
-        text: "Email support@rapydryd.com or use the privacy option in the app settings. We may ask you to confirm your identity first. We will reply within 30 days, and tell you if we need more time or cannot meet a request, and why. There is no charge unless a request is clearly unreasonable or repeated.",
-      },
-      {
-        kind: "p",
-        lead: "Deleting your account.",
-        text: "You can ask us to close your account at any time. Some records, such as trip and payment records and complaint files, may need to be kept for the periods in section 8.",
-      },
-      {
-        kind: "p",
-        lead: "Complaints.",
-        text: "If you are unhappy with how we handled your data, please contact us first. You also have the right to complain to the Nigeria Data Protection Commission (NDPC).",
+        text: "The Company does not sell personal data or rent it to third parties for their independent marketing purposes. The Company shall take reasonable steps to ensure that only information necessary for the relevant purpose is disclosed.",
       },
     ],
   },
   {
-    id: "children-cookies-changes",
-    number: "10",
-    title: "Children, cookies, camera, changes and contact",
+    id: "payments-and-partners",
+    number: "07",
+    title: "Payments, partners and optional features",
     blocks: [
       {
-        kind: "defs",
-        items: [
-          {
-            term: "Children.",
-            text: "RapydRyd is for people aged 18 and over. We do not knowingly collect personal data from anyone under 18. If you believe a child has given us data, write to us and we will delete it. A rider may travel with a child, but the account holder must be an adult and is responsible for that child\u2019s trip.",
-          },
-          {
-            term: "Website and cookies.",
-            text: "Our website uses cookies and similar tools to keep it working, measure visits and improve content. You can manage non-essential cookies in your browser settings or through the cookie banner. Our apps may use similar technologies for analytics and crash reporting.",
-          },
-          {
-            term: "In-trip safety camera (when available).",
-            text: "If we introduce an in-trip safety camera, it will record only during active RapydRyd trips and only with clear notice in the app. Use of the camera for a trip will require the relevant party\u2019s agreement where the law requires consent. Recordings will be used only to review safety reports and serious incidents, with strict access controls and a defined retention period stated when the feature launches. We will update this policy before the camera goes live.",
-          },
-          {
-            term: "Links to other services.",
-            text: "Our apps and website may link to partner or third-party services. Their privacy practices are their own.",
-          },
-          {
-            term: "Changes to this policy.",
-            text: "We may update this policy as our service or the law changes. We will post the new version with its effective date and tell you in the app or by message when a change is significant. Continued use after the effective date means you accept the update.",
-          },
+        kind: "p",
+        text: "Payments and driver payouts are processed through the Company's designated payment providers. The Company receives transaction confirmations and limited information necessary for reconciliation, support and record-keeping.",
+      },
+      {
+        kind: "p",
+        text: "Participation in DriverCare benefits is voluntary. Where a user elects to participate, the Company may share the information reasonably required by the relevant provider. Health information is sensitive personal data and shall be handled by the relevant licensed provider under its own lawful arrangements; the Company shall not collect or retain such information unless lawfully necessary for its role.",
+      },
+      {
+        kind: "p",
+        text: "Where Ride Now, Pay Later or other financing options are made available, credit assessment, lending and repayment decisions shall be undertaken by the relevant licensed financing partner. The Company shall update this Policy and provide any required notice or obtain consent before introducing a feature involving materially different personal data processing, including WhatsApp booking or in-trip camera recording.",
+      },
+    ],
+  },
+  {
+    id: "transfers-security-breaches",
+    number: "08",
+    title: "International transfers, security and breaches",
+    blocks: [
+      {
+        kind: "p",
+        text: "Some service providers may store or process personal data outside Nigeria. Where this occurs, the Company shall ensure that the transfer is made in accordance with the NDPA and applicable NDPC requirements, including the use of appropriate safeguards.",
+      },
+      {
+        kind: "p",
+        text: "The Company shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss, alteration, disclosure or destruction. Such measures may include access controls, encryption, secure storage, role-based permissions and staff confidentiality obligations. Users are responsible for keeping their passwords and trip PINs secure.",
+      },
+      {
+        kind: "p",
+        text: "Where a personal data breach occurs, the Company shall investigate, contain and document the incident and make notifications to the NDPC and affected persons within the time and in the circumstances required by the NDPA and applicable regulations.",
+      },
+    ],
+  },
+  {
+    id: "retention",
+    number: "09",
+    title: "Retention of personal data",
+    blocks: [
+      {
+        kind: "p",
+        text: "Personal data shall be retained only for as long as reasonably necessary for the purpose for which it was collected, subject to legal, regulatory, accounting, dispute-resolution and record-preservation requirements. The Company's current retention periods are:",
+      },
+      {
+        kind: "table",
+        columns: ["Category", "Retention period"],
+        rows: [
+          ["Account details", "While account is active and 12 months after closure"],
+          [
+            "Driver verification documents",
+            "While driver is active and 24 months after leaving, unless law requires longer",
+          ],
+          [
+            "Selfie / identity-matching image",
+            "While driver is active and up to 12 months after leaving, or earlier if no longer needed",
+          ],
+          ["Precise trip location and routes", "12 months, then deleted or anonymised"],
+          ["Trip, fare and payment records", "6 years for tax and accounting purposes"],
+          ["Support and complaint records", "3 years after the case closes"],
+          ["Voice notes, when introduced", "90 days unless linked to an open complaint"],
+          ["Marketing preferences", "Until consent is withdrawn"],
         ],
+      },
+      {
+        kind: "p",
+        text: "The Company may retain information for a longer period where required by law or reasonably necessary in connection with an investigation, dispute or legal proceeding. When retention is no longer justified, information shall be securely deleted or anonymised.",
+      },
+    ],
+  },
+  {
+    id: "rights",
+    number: "10",
+    title: "Rights of data subjects",
+    blocks: [
+      {
+        kind: "p",
+        text: "Subject to applicable law, users may request access to their personal data, correction of inaccurate information, deletion where legally permissible, restriction of or objection to certain processing, portability where applicable, withdrawal of consent, and human review of qualifying decisions involving automated processing. Users may also lodge a complaint with the NDPC.",
+      },
+      {
+        kind: "p",
+        text: "Requests may be sent to support@rapydryd.com. The Company may request reasonable proof of identity and shall respond within the period prescribed by applicable law. Account closure does not require the Company to delete records which it is legally required or otherwise lawfully entitled to retain.",
+      },
+    ],
+  },
+  {
+    id: "children-cookies-links",
+    number: "11",
+    title: "Children, cookies and third-party links",
+    blocks: [
+      {
+        kind: "p",
+        text: "RapydRyd is intended for persons aged eighteen (18) years and above. A minor shall not independently register for or operate an account. An adult rider who travels with a child remains responsible for the child's supervision during the trip.",
+      },
+      {
+        kind: "p",
+        text: "The Company's website and applications may use cookies and similar technologies for essential functionality, analytics, security and service improvement. Non-essential cookies shall be deployed subject to applicable consent requirements. Third-party websites and services may operate under their own privacy policies.",
+      },
+    ],
+  },
+  {
+    id: "changes",
+    number: "12",
+    title: "Changes to this policy",
+    blocks: [
+      {
+        kind: "p",
+        text: "The Company may amend this Policy to reflect changes in law, technology, services or business operations. Material changes shall be communicated through the application, website, email or other appropriate means. Where a change requires consent, the Company shall obtain that consent before commencing the relevant processing.",
       },
     ],
   },
