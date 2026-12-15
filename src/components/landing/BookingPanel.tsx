@@ -40,7 +40,7 @@ import { naira } from "@/lib/money";
 import { dropoffChoices, offerModeAllowed, quoteFor } from "@/lib/quote";
 import { useBookingStore } from "@/store/useBookingStore";
 import { brand } from "@/theme/tokens";
-import { BookRideButton, NeutralButton, SosButton } from "@/components/ui/Actions";
+import { DownloadButton, NeutralButton, SosButton } from "@/components/ui/Actions";
 
 const serviceIcon: Record<ServiceKind, typeof DirectionsCar> = {
   ride: DirectionsCar,
@@ -210,7 +210,7 @@ export function BookingPanel() {
               <Typography sx={{ fontFamily: "var(--font-sora), sans-serif", fontSize: "1.7rem", fontWeight: 650, letterSpacing: "-0.04em" }}>{naira(shown)}</Typography>
             </Box>
             {state.error && <Typography color="error" variant="body2" sx={{ mb: 1 }}>{state.error}</Typography>}
-            {rideLike ? <BookRideButton type="submit" fullWidth /> : (
+            {rideLike ? <DownloadButton fullWidth /> : (
               <NeutralButton type="submit" fullWidth>
                 {state.service === "food" || state.service === "grocery" ? "Place order" : state.service === "courier" ? "Send package" : state.service === "freight" ? "Request haul" : "Reserve vehicle"}
               </NeutralButton>

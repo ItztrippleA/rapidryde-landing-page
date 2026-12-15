@@ -23,7 +23,7 @@ export function SiteFooter() {
           <FooterLink href="/earn">Earn with Rapyd</FooterLink>
           <FooterLink href="/#drivers">Drivers</FooterLink>
           <FooterLink href="/#safety">Safety</FooterLink>
-          <FooterLink href="/waitlist">Join the waitlist</FooterLink>
+          <FooterLink href="/#download">Download the app</FooterLink>
           <FooterLink href="/terms">Terms and conditions</FooterLink>
           <FooterLink href="/privacy">Privacy policy</FooterLink>
         </Box>

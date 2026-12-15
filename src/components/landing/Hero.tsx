@@ -12,7 +12,7 @@ import {
   useTransform,
 } from "framer-motion";
 import { Mark } from "@/components/brand/Mark";
-import { JoinWaitlistButton, EarnWithRapidButton } from "@/components/ui/Actions";
+import { DownloadButton, EarnWithRapidButton } from "@/components/ui/Actions";
 import { brand } from "@/theme/tokens";
 import { PhoneApp } from "./PhoneApp";
 import { Typewriter } from "./Typewriter";
@@ -308,7 +308,7 @@ export function Hero() {
                 transition: "opacity 0.55s ease 0.12s, transform 0.55s ease 0.12s",
               }}
             >
-              <JoinWaitlistButton size="large" />
+              <DownloadButton size="large" />
               <EarnWithRapidButton appearance="inverse" />
             </Box>
             <Typography
