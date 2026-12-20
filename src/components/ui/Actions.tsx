@@ -20,7 +20,7 @@ const apps = {
   },
   driver: {
     label: "Driver",
-    android: "https://expo.dev/artifacts/eas/pVvlVX0zZ3lLNB6_Od17XEjtibWWs7Alwam3ibyjGWc.apk",
+    android: "https://expo.dev/artifacts/eas/Ad6Uzk3dxqihhghm6ESyOPjw2CEWvjRu41Ok4CYQHYs.apk",
     ios: "https://apps.apple.com/ng/app/rapyd-ryd-driver/id6840628757",
   },
 } as const;
