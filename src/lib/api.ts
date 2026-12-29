@@ -4,6 +4,17 @@ export function hasApi() {
   return apiBase.length > 0;
 }
 
+/** Record an app download click on the landing page. Fire and forget. */
+export function trackDownload(app: "driver" | "rider", platform: "android" | "ios") {
+  if (!apiBase) return;
+  void fetch(`${apiBase}/downloads`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ app, platform }),
+    keepalive: true,
+  }).catch(() => undefined);
+}
+
 export async function api<T>(path: string, init?: RequestInit): Promise<T> {
   if (!apiBase) {
     throw new Error("API URL is not configured.");

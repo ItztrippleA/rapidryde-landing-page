@@ -7,6 +7,7 @@ import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
 import { useTheme } from "@mui/material/styles";
 import { brand } from "@/theme/tokens";
+import { trackDownload } from "@/lib/api";
 import { Reveal, SectionHeadline, SectionKicker } from "./motion";
 
 const apps = [
@@ -91,6 +92,7 @@ export function DownloadBand() {
                   component="a"
                   href={app.android}
                   download
+                  onClick={() => trackDownload(app.id as "driver" | "rider", "android")}
                   startIcon={<AndroidIcon />}
                   sx={{
                     bgcolor: dark ? brand.gold : brand.orange,
@@ -107,6 +109,7 @@ export function DownloadBand() {
                   href={app.ios}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackDownload(app.id as "driver" | "rider", "ios")}
                   startIcon={<AppleIcon />}
                   sx={{
                     border: "1px solid",

@@ -10,6 +10,7 @@ import ListItemIcon from "@mui/material/ListItemIcon";
 import Typography from "@mui/material/Typography";
 import { useTheme } from "@mui/material/styles";
 import NextLink from "next/link";
+import { trackDownload } from "@/lib/api";
 import { brand } from "@/theme/tokens";
 
 const apps = {
@@ -96,7 +97,10 @@ export function DownloadButton({ size = "medium", fullWidth = false }: { size?: 
                 component="a"
                 href={apps[role].android}
                 download
-                onClick={close}
+                onClick={() => {
+                  trackDownload(role, "android");
+                  close();
+                }}
               >
                 <ListItemIcon>
                   <AndroidIcon fontSize="small" />
@@ -109,7 +113,10 @@ export function DownloadButton({ size = "medium", fullWidth = false }: { size?: 
                 href={apps[role].ios}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={close}
+                onClick={() => {
+                  trackDownload(role, "ios");
+                  close();
+                }}
               >
                 <ListItemIcon>
                   <AppleIcon fontSize="small" />
