@@ -16,7 +16,7 @@ import { brand } from "@/theme/tokens";
 const apps = {
   rider: {
     label: "Rider (customer)",
-    android: "https://expo.dev/artifacts/eas/cChSwXtpVIMkbI4E8tOOPokQbuzAJ4Aj3zawdS_v5bc.apk",
+    android: "https://expo.dev/artifacts/eas/j7aLwYfIJENWR-QkUaC41jC4UVWM6ROQ-MtMMtUuNnE.apk",
     ios: "https://apps.apple.com/ng/app/rapyd-ryd/id6840608000",
   },
   driver: {

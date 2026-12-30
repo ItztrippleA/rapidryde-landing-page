@@ -16,7 +16,7 @@ const apps = [
     name: "Rapyd Ryd",
     label: "For riders",
     body: "Book a ride, see the price first and follow your driver on the map.",
-    android: "https://expo.dev/artifacts/eas/cChSwXtpVIMkbI4E8tOOPokQbuzAJ4Aj3zawdS_v5bc.apk",
+    android: "https://expo.dev/artifacts/eas/j7aLwYfIJENWR-QkUaC41jC4UVWM6ROQ-MtMMtUuNnE.apk",
     ios: "https://apps.apple.com/ng/app/rapyd-ryd/id6840608000",
   },
   {
